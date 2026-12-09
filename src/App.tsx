@@ -406,7 +406,53 @@ export default function App() {
               Ikuti prosesnya secara berurutan agar tokomu cepat siap menerima pesanan.
             </p>
           </div>
-          <div className="relative mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <div className="relative mt-16 overflow-hidden rounded-[2.5rem] bg-[#17241d] text-white">
+            <div className="grid lg:grid-cols-[.9fr_1.1fr]">
+              <div className="flex flex-col justify-center p-8 sm:p-12 lg:p-14">
+                <div className="mb-6 flex items-center gap-3">
+                  <span className="grid h-11 w-11 place-items-center rounded-full bg-[#b8e157] text-[#17241d]">
+                    <Icon name="phone" className="h-5 w-5" />
+                  </span>
+                  <span className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#b8e157]">
+                    Video panduan
+                  </span>
+                </div>
+                <h3 className="max-w-lg text-3xl font-black leading-tight tracking-[-0.04em] sm:text-4xl">
+                  Lihat langsung cara menggunakan merchant Gojek.
+                </h3>
+                <p className="mt-5 max-w-lg leading-7 text-white/60">
+                  Video ini memperlihatkan rangkaian langkah penggunaan secara langsung. Tonton
+                  hingga selesai, lalu gunakan empat ringkasan di bawah sebagai pengingat.
+                </p>
+                <div className="mt-8 flex flex-wrap gap-3 text-xs font-bold">
+                  <span className="rounded-full border border-white/15 px-4 py-2.5">
+                    Durasi 2 menit
+                  </span>
+                  <span className="rounded-full border border-white/15 px-4 py-2.5">
+                    Panduan langkah demi langkah
+                  </span>
+                </div>
+              </div>
+              <div className="relative flex min-h-[560px] items-center justify-center overflow-hidden bg-[#087c43] p-8">
+                <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full border-[48px] border-[#b8e157]/20" />
+                <div className="absolute -bottom-12 -left-12 h-36 w-36 rounded-full bg-[#b8e157]/20" />
+                <div className="relative w-full max-w-[270px] overflow-hidden rounded-[2rem] border-[6px] border-[#0d1812] bg-black shadow-[0_28px_70px_rgba(0,0,0,.35)]">
+                  <video
+                    className="aspect-[9/20] w-full bg-black object-contain"
+                    controls
+                    playsInline
+                    preload="metadata"
+                    poster="/panduan-langkah-poster.jpg"
+                    aria-label="Video panduan langkah menggunakan merchant Gojek"
+                  >
+                    <source src="/panduan-langkah-merchant.mp4" type="video/mp4" />
+                    Browser Anda tidak mendukung pemutar video.
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="relative mt-10 grid gap-5 md:grid-cols-2 lg:mt-14 lg:grid-cols-4">
             <div className="absolute left-[10%] right-[10%] top-12 hidden border-t-2 border-dashed border-[#cbd4c7] lg:block" />
             {steps.map((step) => (
               <article
