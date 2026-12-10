@@ -1,2 +1,6 @@
 # AgentPlat packages this default favicon directly from source without LFS hydration.
 favicon.png -filter -diff -merge -text
+
+# Vercel needs these public assets stored directly instead of as Git LFS pointers.
+panduan-langkah-merchant.mp4 -filter -diff -merge -text
+panduan-langkah-poster.jpg -filter -diff -merge -text
